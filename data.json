@@ -1,0 +1,58 @@
+{
+   "parcours": [
+    {
+      "annee": "2022 – 2027",
+      "diplome": "Licence Informatique (L3)",
+      "ecole": "Université François Rabelais – Tours / Blois",
+      "description": "Développement logiciel (Java, Python, Web), gestion de bases de données (SQL, MySQL), administration systèmes Linux et analyse des besoins."
+    },
+    {
+      "annee": "2021 – 2022",
+      "diplome": "Baccalauréat Général",
+      "ecole": "CNED – CPRED (Pointe-Noire, Congo-Brazzaville)",
+      "description": "Formation scientifique générale et acquisition des fondamentaux analytiques."
+    }
+  ],
+  "projets": [
+    {
+      "titre": "Sales Dashboard - Power BI",
+      "description": "Tableau de bord décisionnel interactif (jeu de données Superstore) pour analyser les ventes, la rentabilité et les marges par catégorie, région et segment client.",
+      "competences": ["Power BI", "Power Query", "DAX", "Business Intelligence", "Excel / CSV"],
+      "lien": "https://github.com/Emmanuel-NDOUDIBATOLA/powerbi-sales-dashboard"
+    },
+    {
+      "titre": "Linux Secure Server",
+      "description": "Déploiement et sécurisation d'un serveur Ubuntu sous VirtualBox : durcissement SSH (clés, blocage root), configuration du pare-feu UFW, protection anti-brute-force et gestion des droits sudo.",
+      "competences": ["Ubuntu Server", "SSH Hardening", "Pare-feu UFW", "Administration Linux", "VirtualBox"],
+      "lien": "https://github.com/Emmanuel-NDOUDIBATOLA/linux-secure-server"
+    },
+    {
+      "titre": "Application Web de Gestion des Commandes Clients",
+      "description": "Application web dynamique complète sous architecture MVC avec authentification administrateur, gestion des sessions, CRUD clients/produits/commandes et tableau de bord de suivi.",
+      "competences": ["Java EE", "Servlets / JSP", "MySQL", "JDBC / DAO", "Apache Tomcat"],
+      "lien": "https://github.com/Emmanuel-NDOUDIBATOLA/Gestion_Commandes_Clients/tree/main"
+    }
+  ],
+    "Jobs": [
+    {
+      "annee": "2025 – 2026",
+      "titre": "Employé polyvalent – KFC",
+      "description": "Gestion des flux en période de forte affluence, polyvalence entre la préparation et le service client, application stricte des normes d'hygiène et de qualité, et coordination efficace au sein d'une équipe dynamique."
+    },
+    {
+      "annee": "2025",
+      "titre": "Agent recenseur – Mairie de Villebarou",
+      "description": "Collecte et vérification de données auprès des administrés sur un secteur dédié, gestion autonome du planning de tournées, accompagnement des habitants dans leurs démarches et garantie de la confidentialité des informations."
+    },
+    {
+      "annee": "2024",
+      "titre": "Agent de tri – La Poste",
+      "description": "Tri, contrôle et acheminement rapide des flux logistiques dans le respect de délais impératifs, suivi rigoureux des procédures de traçabilité et maintien d'une cadence élevée sans erreur."
+    },
+    {
+      "annee": "2024",
+      "titre": "Opérateur de production – Elis",
+      "description": "Contrôle qualité sur ligne de production, respect des consignes de sécurité et des standards industriels, et collaboration étroite avec l'équipe pour assurer la continuité du service."
+    }
+  ]
+}

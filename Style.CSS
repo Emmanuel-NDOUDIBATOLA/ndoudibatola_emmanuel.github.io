@@ -1,0 +1,65 @@
+:root {
+    --couleur-principale: #2563eb;
+    --fond: #f8fafc;
+    --carte: #ffffff;
+    --texte: #1e293b;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: var(--carte);
+    text-align: center;
+    padding: 3rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.liens-contact a {
+    display: inline-block;
+    margin: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    background: var(--couleur-principale);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+h2 {
+    border-bottom: 2px solid var(--couleur-principale);
+    padding-bottom: 0.5rem;
+    margin-top: 2.5rem;
+}
+
+.grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.carte {
+    background: var(--carte);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.carte h3 { margin-top: 0; color: var(--couleur-principale); }
+.date { font-size: 0.85rem; color: #64748b; font-weight: bold; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+.tag { background: #e0e7ff; color: #1d4ed8; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.8rem; }
